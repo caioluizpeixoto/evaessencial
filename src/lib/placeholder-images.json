@@ -35,6 +35,12 @@
       "description": "Datas Comemorativas",
       "imageUrl": "https://images.unsplash.com/photo-1543258103-a62bdc069871?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxob2xpZGF5JTIwZGVjb3JhdGlvbnN8ZW58MHx8fHwxNzY1Mzg3NDQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "holiday decorations"
+    },
+    {
+      "id": "gallery-7",
+      "description": "Moldes Lilo",
+      "imageUrl": "https://images.unsplash.com/photo-1695747003932-1d49f5d6f4f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaGFyYWN0ZXIlMjBjcmFmdHN8ZW58MHx8fHwxNzY1Mzg3NDQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "character crafts"
     }
   ]
 }
