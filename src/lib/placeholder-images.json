@@ -1,4 +1,3 @@
-
 {
   "placeholderImages": [
     {
@@ -9,7 +8,9 @@
     },
     {
       "id": "gallery-2",
-      "description": "Moldes Natal"
+      "description": "Moldes Natal",
+      "src": "https://i.postimg.cc/ZqScx4fF/Gemini-Generated-Image-8kjw3z8kjw3z8kjw.png",
+      "hint": "christmas patterns"
     },
     {
       "id": "gallery-3",
