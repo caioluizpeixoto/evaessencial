@@ -9,9 +9,6 @@ export function HeroSection() {
           <br />
           <span className="text-foreground">de E.V.A</span>
         </h1>
-        <p className="mx-auto max-w-[700px] text-foreground/80 md:text-xl mt-6">
-          Conquiste sua independência!
-        </p>
       </div>
     </section>
   );
