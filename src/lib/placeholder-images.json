@@ -3,7 +3,9 @@
   "placeholderImages": [
     {
       "id": "gallery-1",
-      "description": "Alfabetos+Numeros"
+      "description": "Alfabetos+Numeros",
+      "src": "https://i.postimg.cc/JhZFRpFc/Gemini-Generated-Image-se1zrcse1zrcse1z.png",
+      "hint": "alphabet numbers"
     },
     {
       "id": "gallery-2",

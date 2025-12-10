@@ -5,6 +5,7 @@ import {
   CardContent,
 } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
+import Image from "next/image";
 
 export function ContentGallery() {
   const galleryItems = PlaceHolderImages;
@@ -32,7 +33,11 @@ export function ContentGallery() {
           <Card key={item.id} className="flex flex-col overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300 bg-card max-w-sm rounded-3xl w-full">
             <CardContent className="p-6 text-center flex flex-col items-center flex-grow">
               <div className="w-48 h-48 relative mb-4 bg-muted rounded-md flex items-center justify-center">
-                <span className="text-muted-foreground text-sm">Imagem aqui</span>
+                {item.src ? (
+                  <Image src={item.src} alt={item.description} width={192} height={192} className="rounded-md object-cover" data-ai-hint={item.hint} />
+                ) : (
+                  <span className="text-muted-foreground text-sm">Imagem aqui</span>
+                )}
               </div>
               <h3 className="font-bold text-xl text-foreground mb-2 flex-grow">{item.description}</h3>
               <p className="text-muted-foreground text-sm mb-4">{getSubtitle(item.description)}</p>
