@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "gallery-1",
-      "description": "Alfabetos + Números",
-      "imageUrl": "https://images.unsplash.com/photo-1725043394860-71304ce2b1b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbHBoYWJldCUyMGxldHRlcnN8ZW58MHx8fHwxNzY1Mzg0NjgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "alphabet letters"
+      "description": "Alfabetos+Numeros",
+      "imageUrl": "https://images.unsplash.com/photo-1694857644174-56b3955b97a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbHBoYWJldCUyMG51bWJlcnN8ZW58MHx8fHwxNzY1Mzg5MjE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "alphabet numbers"
     },
     {
       "id": "gallery-2",
@@ -15,31 +15,79 @@
     {
       "id": "gallery-3",
       "description": "Moldes Animais",
-      "imageUrl": "https://images.unsplash.com/photo-1695747001470-221047e78003?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhbmltYWwlMjBjcmFmdHN8ZW58MHx8fHwxNzY1Mzg3NDQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1759365873954-210b38481d2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhbmltYWwlMjBjcmFmdHN8ZW58MHx8fHwxNzY1Mzg3NDQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "animal crafts"
     },
     {
       "id": "gallery-4",
-      "description": "Moldes Wandinha",
-      "imageUrl": "https://images.unsplash.com/photo-1695747003932-1d49f5d6f4f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaGFyYWN0ZXIlMjBjcmFmdHN8ZW58MHx8fHwxNzY1Mzg3NDQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "character crafts"
+      "description": "600 Moldes Atualizados",
+      "imageUrl": "https://images.unsplash.com/photo-1742294621029-c0e617f5e7c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx1cGRhdGVkJTIwbW9sZHN8ZW58MHx8fHwxNzY1Mzg5MjE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "updated molds"
     },
     {
       "id": "gallery-5",
-      "description": "Flores & Folhagens",
-      "imageUrl": "https://images.unsplash.com/photo-1627923685122-1d72a12dc22d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmbG93ZXIlMjBwYXBlcnxlbnwwfHx8fDE3NjUzODc0NDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "flower paper"
+      "description": "+1500 Moldes Variados",
+      "imageUrl": "https://images.unsplash.com/photo-1603200849969-4cd4d1dcc0b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx2YXJpZWQlMjBtb2xkc3xlbnwwfHx8fDE3NjUzODkyMTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "varied molds"
     },
     {
       "id": "gallery-6",
-      "description": "Datas Comemorativas",
-      "imageUrl": "https://images.unsplash.com/photo-1543258103-a62bdc069871?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxob2xpZGF5JTIwZGVjb3JhdGlvbnN8ZW58MHx8fHwxNzY1Mzg3NDQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "holiday decorations"
+      "description": "Moldes-Frutas",
+      "imageUrl": "https://images.unsplash.com/photo-1757941288470-888a418852b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmcnVpdCUyMG1vbGRzfGVufDB8fHx8MTc2NTM4OTIxNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fruit molds"
     },
     {
       "id": "gallery-7",
-      "description": "Moldes Lilo",
-      "imageUrl": "https://images.unsplash.com/photo-1695747003932-1d49f5d6f4f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaGFyYWN0ZXIlMjBjcmFmdHN8ZW58MHx8fHwxNzY1Mzg3NDQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Moldes Bíblicos",
+      "imageUrl": "https://images.unsplash.com/photo-1685800750376-f4497f5da428?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YmlibGljYWwlMjBjcmFmdHN8ZW58MHx8fHwxNzY1Mzg5MjE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "biblical crafts"
+    },
+    {
+      "id": "gallery-8",
+      "description": "Moldes Seu Lobato",
+      "imageUrl": "https://images.unsplash.com/photo-1630786784278-e1624802a3a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmYXJtJTIwYW5pbWFsc3xlbnwwfHx8fDE3NjUzNzkxNTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "farm animals"
+    },
+    {
+      "id": "gallery-9",
+      "description": "Mini Curso",
+      "imageUrl": "https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxvbmxpbmUlMjBjb3Vyc2V8ZW58MHx8fHwxNzY1MzQ4NDU5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "online course"
+    },
+    {
+      "id": "gallery-10",
+      "description": "Moldes Galinha Pintadinha",
+      "imageUrl": "https://images.unsplash.com/photo-1714628120669-8667c902ca30?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYXJ0b29uJTIwY2hhcmFjdGVyfGVufDB8fHx8MTc2NTMwMzEyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cartoon character"
+    },
+    {
+      "id": "gallery-11",
+      "description": "Molde Lilo Stitch",
+      "imageUrl": "https://images.unsplash.com/photo-1641302109095-da46fffa3d75?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2FydG9vbiUyMGNoYXJhY3RlcnxlbnwwfHx8fDE3NjUzMDMxMjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cartoon character"
+    },
+    {
+      "id": "gallery-12",
+      "description": "Bônus 1",
+      "imageUrl": "https://picsum.photos/seed/bonus12/400/400",
+      "imageHint": "bonus content"
+    },
+    {
+      "id": "gallery-13",
+      "description": "Bônus 2",
+      "imageUrl": "https://picsum.photos/seed/bonus13/400/400",
+      "imageHint": "bonus content"
+    },
+    {
+      "id": "gallery-14",
+      "description": "Bônus 3",
+      "imageUrl": "https://picsum.photos/seed/bonus14/400/400",
+      "imageHint": "bonus content"
+    },
+    {
+      "id": "gallery-15",
+      "description": "Moldes Wandinha",
+      "imageUrl": "https://images.unsplash.com/photo-1695747001769-15ac88863f90?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjaGFyYWN0ZXIlMjBjcmFmdHN8ZW58MHx8fHwxNzY1Mzg3NDQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "character crafts"
     }
   ]
