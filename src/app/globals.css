@@ -4,7 +4,7 @@
 
 @layer base {
   :root {
-    --background: 336 67% 95%; /* Very light pink */
+    --background: 0 0% 98%; /* Light Gray */
     --foreground: 224 71% 4%;
 
     --card: 0 0% 100%;
@@ -13,24 +13,24 @@
     --popover: 0 0% 100%;
     --popover-foreground: 224 71% 4%;
 
-    --primary: 274 43% 62%; /* Lilac */
-    --primary-foreground: 0 0% 100%; /* White */
+    --primary: 140 55% 70%; /* Light Green */
+    --primary-foreground: 20 15% 25%; /* Dark Gray */
 
-    --secondary: 340 71% 83%; /* Soft pink */
+    --secondary: 336 67% 95%; /* Very light pink */
     --secondary-foreground: 224 71% 4%;
 
-    --muted: 275 41% 92%; /* Lighter lavender */
+    --muted: 220 9% 95%; /* Lighter gray */
     --muted-foreground: 240 5% 34%;
 
-    --accent: 340 71% 83%; /* Soft pink */
+    --accent: 336 67% 90%; /* Light Pink for gradient */
     --accent-foreground: 224 71% 4%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
 
-    --border: 275 41% 89%;
-    --input: 275 41% 89%;
-    --ring: 274 43% 62%; /* Lilac */
+    --border: 220 13% 91%;
+    --input: 220 13% 89%;
+    --ring: 140 55% 70%; /* Light Green */
     
     --radius: 0.75rem;
 
@@ -55,19 +55,19 @@
     --card-foreground: 0 0% 98%;
     --popover: 240 10% 4%;
     --popover-foreground: 0 0% 98%;
-    --primary: 275 41% 89%; /* Light lavender */
-    --primary-foreground: 224 71% 4%;
-    --secondary: 340 71% 83%;
+    --primary: 140 55% 70%; /* Light Green */
+    --primary-foreground: 20 15% 25%;
+    --secondary: 336 67% 95%;
     --secondary-foreground: 0 0% 98%;
     --muted: 240 4% 16%;
     --muted-foreground: 240 5% 65%;
-    --accent: 240 4% 16%;
+    --accent: 336 67% 90%;
     --accent-foreground: 0 0% 98%;
     --destructive: 0 63% 31%;
     --destructive-foreground: 0 0% 98%;
     --border: 240 4% 16%;
     --input: 240 4% 16%;
-    --ring: 275 41% 89%;
+    --ring: 140 55% 70%;
     --chart-1: 220 70% 50%;
     --chart-2: 160 60% 45%;
     --chart-3: 30 80% 55%;
