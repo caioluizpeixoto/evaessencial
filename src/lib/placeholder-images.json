@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "gallery-1",
+      "description": "Alfabetos + Números",
+      "imageUrl": "https://images.unsplash.com/photo-1725043394860-71304ce2b1b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbHBoYWJldCUyMGxldHRlcnN8ZW58MHx8fHwxNzY1Mzg0NjgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "alphabet letters"
+    },
+    {
+      "id": "gallery-2",
+      "description": "Moldes Natal",
+      "imageUrl": "https://images.unsplash.com/photo-1638829154768-fa58e0bf0c75?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjaHJpc3RtYXMlMjBjcmFmdHN8ZW58MHx8fHwxNzY1Mzg3NDQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "christmas crafts"
+    },
+    {
+      "id": "gallery-3",
+      "description": "Moldes Animais",
+      "imageUrl": "https://images.unsplash.com/photo-1695747001470-221047e78003?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhbmltYWwlMjBjcmFmdHN8ZW58MHx8fHwxNzY1Mzg3NDQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "animal crafts"
+    },
+    {
+      "id": "gallery-4",
+      "description": "Moldes Wandinha",
+      "imageUrl": "https://images.unsplash.com/photo-1695747003932-1d49f5d6f4f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjaGFyYWN0ZXIlMjBjcmFmdHN8ZW58MHx8fHwxNzY1Mzg3NDQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "character crafts"
+    },
+    {
+      "id": "gallery-5",
+      "description": "Flores & Folhagens",
+      "imageUrl": "https://images.unsplash.com/photo-1627923685122-1d72a12dc22d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmbG93ZXIlMjBwYXBlcnxlbnwwfHx8fDE3NjUzODc0NDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "flower paper"
+    },
+    {
+      "id": "gallery-6",
+      "description": "Datas Comemorativas",
+      "imageUrl": "https://images.unsplash.com/photo-1543258103-a62bdc069871?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxob2xpZGF5JTIwZGVjb3JhdGlvbnN8ZW58MHx8fHwxNzY1Mzg3NDQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "holiday decorations"
+    }
+  ]
 }
