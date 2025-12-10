@@ -6,6 +6,7 @@ export type ImagePlaceholder = {
   description: string;
   src?: string;
   hint?: string;
+  link?: string;
 };
 
 export const PlaceHolderImages: ImagePlaceholder[] = data.placeholderImages;

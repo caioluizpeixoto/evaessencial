@@ -3,20 +3,15 @@
     {
       "id": "gallery-1",
       "description": "Alfabetos+Numeros",
-      "src": "https://i.postimg.cc/JhZFRpFc/Gemini-Generated-Image-se1zrcse1zrcse1z.png",
-      "hint": "alphabet numbers"
+      "link": "https://drive.google.com/drive/folders/1NJbKRVrLQ0cC4q6Bgokzim1Vy85jZQhb"
     },
     {
       "id": "gallery-2",
-      "description": "Moldes Natal",
-      "src": "https://i.postimg.cc/ZqScx4fF/Gemini-Generated-Image-8kjw3z8kjw3z8kjw.png",
-      "hint": "christmas patterns"
+      "description": "Moldes Natal"
     },
     {
       "id": "gallery-3",
-      "description": "Moldes Animais",
-      "src": "https://i.postimg.cc/nVgq1nrr/Gemini-Generated-Image-50miq50miq50miq5.png",
-      "hint": "animals patterns"
+      "description": "Moldes Animais"
     },
     {
       "id": "gallery-4",
