@@ -17,11 +17,11 @@ export function ContentGallery() {
           <Card key={item.id} className="flex flex-col overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300 bg-card max-w-sm rounded-3xl w-full">
             <CardContent className="p-6 text-center flex flex-col items-center flex-grow">
               <h3 className="font-bold text-xl text-foreground mb-2 flex-grow">{item.description}</h3>
-              <div className="text-muted-foreground text-sm mb-4 flex items-center">
+              <div className="text-white text-sm mb-4 flex items-center">
                 <span className="mr-2">Acesso liberado • Baixar agora!</span>
                 <Download className="w-4 h-4" />
               </div>
-              <Button className="w-full uppercase font-bold rounded-full mt-auto" size="lg">Acessar Conteúdo</Button>
+              <Button className="w-full uppercase font-bold rounded-full mt-auto bg-gradient-to-r from-pink-500 to-purple-600 hover:from-pink-600 hover:to-purple-700 text-white" size="lg">Acessar Conteúdo</Button>
             </CardContent>
           </Card>
         ))}
