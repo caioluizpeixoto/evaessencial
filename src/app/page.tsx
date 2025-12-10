@@ -1,8 +1,6 @@
 import { WelcomeModal } from "@/components/welcome-modal";
 import { HeroSection } from "@/components/hero-section";
 import { ContentGallery } from "@/components/content-gallery";
-import { PaywallSection } from "@/components/paywall-section";
-import { PremiumDetails } from "@/components/premium-details";
 import { AppFooter } from "@/components/app-footer";
 import { ScrollFadeIn } from "@/components/scroll-fade-in";
 
@@ -16,15 +14,6 @@ export default function Home() {
         <ScrollFadeIn>
           <ContentGallery />
         </ScrollFadeIn>
-        
-        <ScrollFadeIn>
-          <PaywallSection />
-        </ScrollFadeIn>
-
-        <ScrollFadeIn>
-          <PremiumDetails />
-        </ScrollFadeIn>
-
       </main>
       <AppFooter />
     </div>
