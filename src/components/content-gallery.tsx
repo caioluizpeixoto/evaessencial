@@ -1,5 +1,5 @@
+
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import Image from "next/image";
 import {
   Card,
   CardContent,
@@ -19,6 +19,9 @@ export function ContentGallery() {
     if (description.toLowerCase().includes("pacote")) {
       return "Pacote de Moldes de E.V.A.";
     }
+    if (description.toLowerCase() === "molde lilo stitch") {
+      return "Molde de E.V.A."
+    }
     return "Moldes de E.V.A.";
   }
 
@@ -28,15 +31,8 @@ export function ContentGallery() {
         {galleryItems.map((item) => (
           <Card key={item.id} className="flex flex-col overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300 bg-card max-w-sm rounded-3xl w-full">
             <CardContent className="p-6 text-center flex flex-col items-center flex-grow">
-              <div className="w-48 h-48 relative mb-4">
-                <Image
-                  src={item.imageUrl}
-                  alt={item.description}
-                  width={400}
-                  height={400}
-                  className="object-contain"
-                  data-ai-hint={item.imageHint}
-                />
+              <div className="w-48 h-48 relative mb-4 bg-muted rounded-md flex items-center justify-center">
+                <span className="text-muted-foreground text-sm">Imagem aqui</span>
               </div>
               <h3 className="font-bold text-xl text-foreground mb-2 flex-grow">{item.description}</h3>
               <p className="text-muted-foreground text-sm mb-4">{getSubtitle(item.description)}</p>
